@@ -1,0 +1,6 @@
+{
+  "name": "Presensi Siswa Barcode WA",
+  "description": "Aplikasi presensi kehadiran siswa dengan pemindaian barcode/QR code dan pengiriman notifikasi WhatsApp otomatis ke orang tua.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
